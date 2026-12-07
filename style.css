@@ -142,6 +142,10 @@
   .principles{grid-template-columns:1fr}
   .principle-pair{width:min(100%,1000px);margin-inline:auto}
   .principle-pair,.principle-pair .principle-card{min-height:360px}
+  /* Keep the copy grounded on the left while letting the media emerge near 30%. */
+  .principle-pair .principle-card>div:not(.line-art),.principle-pair .card-number{max-width:32%}
+  .principle-pair .principle-light{background:linear-gradient(90deg,#e9f0e7 0%,#e9f0e7 20%,rgba(233,240,231,.9) 30%,rgba(233,240,231,.45) 42%,transparent 56%)}
+  .principle-pair .principle-green{background:linear-gradient(90deg,#176c5d 0%,#176c5d 20%,rgba(23,108,93,.9) 30%,rgba(23,108,93,.45) 42%,transparent 56%)}
   .principle-pair .card-video{object-position:70% 27%}
   .principle-pair .principle-photo-last img{object-position:70% top}
 }
