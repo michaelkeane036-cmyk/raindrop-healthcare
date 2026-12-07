@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Get to know Raindrop Healthcare, a home care brand built around people and the comfort of home.">
+    <meta name="theme-color" content="#f7f8f3">
+    <title>Raindrop Healthcare | Care begins at home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2c.6 5.2 2.8 7.4 8 8-5.2.6-7.4 2.8-8 8-.6-5.2-2.8-7.4-8-8 5.2-.6 7.4-2.8 8-8Z"/></symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 8.5c0 4.2-8.8 9.7-8.8 9.7S3.2 12.7 3.2 8.5a4.5 4.5 0 0 1 8-2.8l.8 1 .8-1a4.5 4.5 0 0 1 8 2.8Z"/></symbol>
+      <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M5.5 9v10h13V9M9.5 19v-6h5v6"/></symbol>
+      <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 8.8 8.8 0 0 1-3.5-.7L4 20l1.2-4.2A8 8 0 1 1 20 11.5ZM8 11.5h8M8 8.5h5"/></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M6.6 3.8 9 3l2.1 4.5-1.7 1.4a14.2 14.2 0 0 0 5.7 5.7l1.4-1.7L21 15l-.8 2.4a3.3 3.3 0 0 1-3.7 2.2C10.4 18.4 5.6 13.6 4.4 7.5a3.3 3.3 0 0 1 2.2-3.7Z"/></symbol>
+    </svg>
+
+    <div class="site-shell" id="top">
+      <header class="site-header wrap">
+        <a class="brand" href="#top" aria-label="Raindrop Healthcare home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>raindrop<span class="brand-sub">healthcare</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#about">Our approach</a><a href="#care">Care at home</a><a href="#how">Getting started</a>
+        </nav>
+        <a class="header-link" href="#contact">Get in touch <svg><use href="#icon-arrow"/></svg></a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+      </header>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#about">Our approach</a><a href="#care">Care at home</a><a href="#how">Getting started</a><a href="#contact">Get in touch</a></nav>
+
+      <main>
+        <section class="hero wrap" aria-labelledby="hero-title">
+          <div class="hero-copy reveal">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE MORE CARE, EVERY DAY</div>
+            <h1 id="hero-title">Care feels better <em>at home.</em></h1>
+            <p class="hero-description">Thoughtful care starts with a simple idea: everyone deserves to feel comfortable, seen, and supported at home.</p>
+            <div class="button-row"><a class="button button-primary" href="#contact">Get in touch <svg><use href="#icon-arrow"/></svg></a><a class="button button-lime" href="#about">Discover Raindrop <svg><use href="#icon-arrow"/></svg></a></div>
+            <div class="hero-bottom"><span class="circle-icon"><svg><use href="#icon-heart"/></svg></span><span>Care centered around<br><strong>what matters most: you.</strong></span></div>
+          </div>
+          <div class="hero-media reveal" data-video-container>
+            <img src="assets/home-care-hero.webp" alt="A caregiver and an older woman sharing a moment at home" fetchpriority="high">
+            <video class="hero-video" muted loop playsinline preload="metadata" poster="assets/home-care-hero.webp" aria-hidden="true"><source src="assets/pexels-nurse-portrait.mp4" type="video/mp4"></video>
+            <div class="media-shade"></div>
+            <span class="media-top-label"><span class="tiny-dot"></span> MADE FOR REAL LIFE</span>
+            <div class="floating-card"><span class="floating-icon"><svg><use href="#icon-heart"/></svg></span><span><strong>Care, with a human touch.</strong><small>Comfort starts with connection</small></span><span class="floating-arrow">↗</span></div>
+            <span class="media-caption">A little care goes a long way <span>✳</span></span>
+            <button class="video-toggle" type="button" hidden aria-label="Pause background video">Ⅱ</button>
+          </div>
+        </section>
+
+        <section class="intro section wrap" id="about">
+          <div class="section-kicker reveal"><span class="kicker-icon"><svg><use href="#icon-spark"/></svg></span> THE RAINDROP WAY</div>
+          <h2 class="intro-title reveal"><span>Good care is more than a service.</span> It’s feeling heard, supported <span class="inline-icon"><svg><use href="#icon-heart"/></svg></span> and at home.</h2>
+          <p class="intro-copy reveal">Because the little things are often the things that matter most.</p>
+          <div class="principles reveal">
+            <div class="principle-pair">
+              <article class="principle-card principle-light"><span class="card-number">01 / OUR APPROACH</span><div><span class="principle-icon"><svg><use href="#icon-heart"/></svg></span><h3>People first.<br>Always.</h3><p>Every person has their own story. Good care starts by listening.</p></div></article>
+              <div class="principle-photo" data-video-container><img src="assets/home-care-moment.webp" alt="A caregiver and an older woman spending time together at home" loading="lazy"><video class="card-video" muted loop playsinline preload="none" poster="assets/home-care-moment.webp" aria-hidden="true"><source src="assets/pexels-healthcare-team.mp4" type="video/mp4"></video><button class="video-toggle" type="button" hidden aria-label="Pause healthcare team video">Ⅱ</button><span class="photo-tag"><span class="tiny-dot"></span> A LITTLE MORE HUMAN</span></div>
+            </div>
+            <div class="principle-pair">
+              <article class="principle-card principle-green"><span class="card-number">02 / OUR BELIEF</span><div><span class="principle-icon"><svg><use href="#icon-home"/></svg></span><h3>Comfort in<br>the familiar.</h3><p>Home is more than a place. It’s a feeling worth caring for.</p></div><div class="line-art" aria-hidden="true"></div></article>
+              <div class="principle-photo principle-photo-last"><img src="assets/family-moment.webp" alt="Family members sharing a quiet moment together" loading="lazy"><span class="photo-tag">Care that feels like care <span>↗</span></span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="care-section section" id="care"><div class="wrap">
+          <div class="care-heading reveal"><div><span class="label">CARE, CLOSE TO HOME</span><h2>For the moments<br>that <em>matter.</em></h2></div><p>Care looks different for everyone. We’re here to start with the person, understand what matters, and help you explore what comes next.</p></div>
+          <div class="care-grid reveal">
+            <article class="care-feature"><img src="assets/pexels-care-at-home.webp" alt="An older man and his caregiver sharing a moment at home" loading="lazy"><div class="feature-overlay"></div><span class="feature-badge"><svg><use href="#icon-heart"/></svg> CARE THAT CONNECTS</span><div class="moment-strip" aria-hidden="true"><div class="moment-track"><div class="moment-set"><img src="assets/pexels-care-visit.webp" alt=""><img src="assets/home-care-moment.webp" alt=""><img src="assets/pexels-home-together.webp" alt=""><img src="assets/pexels-home-companionship.webp" alt=""></div><div class="moment-set"><img src="assets/pexels-care-visit.webp" alt=""><img src="assets/home-care-moment.webp" alt=""><img src="assets/pexels-home-together.webp" alt=""><img src="assets/pexels-home-companionship.webp" alt=""></div></div></div><div class="feature-text"><span>THE COMFORT OF HOME</span><h3>More comfort.<br>More connection.</h3></div></article>
+            <div class="care-side"><article class="care-text-card"><img class="care-side-photo" src="assets/pexels-shared-memories.webp" alt="Two women sharing a happy memory together" loading="lazy"><span class="round-arrow">↗</span><span class="card-number">A MORE PERSONAL APPROACH</span><div class="care-text-copy"><h3>Because every<br>story is different.</h3><p>We believe care should begin with a conversation about you and the people closest to you.</p></div></article><article class="care-note"><span class="note-icon"><svg><use href="#icon-spark"/></svg></span><div><h3>Small moments.<br>Meaningful care.</h3><p>Thoughtful support begins with understanding.</p></div></article></div>
+          </div>
+        </div></section>
+
+        <section class="how-section section wrap" id="how"><div class="section-center reveal"><span class="label">GETTING STARTED</span><h2>Let’s take the next<br>step <em>together.</em></h2><p>A good place to begin is simply saying hello.</p></div>
+          <div class="steps-carousel" aria-label="Getting started" role="region" aria-roledescription="carousel">
+            <div class="steps" id="steps-track" tabindex="0" aria-label="Getting started steps"><article class="step" aria-label="Step 1 of 4"><span class="step-number">01</span><span class="step-icon"><img src="assets/pexels-care-visit.webp" alt="" loading="lazy"></span><h3>Reach out</h3><p>Start a conversation with Raindrop about what you’re looking for.</p></article><article class="step" aria-label="Step 2 of 4"><span class="step-number">02</span><span class="step-icon"><img src="assets/pexels-shared-memories.webp" alt="" loading="lazy"></span><h3>Share what matters</h3><p>Tell us a little about your situation and what’s important to you.</p></article><article class="step" aria-label="Step 3 of 4"><span class="step-number">03</span><span class="step-icon"><img src="assets/pexels-home-companionship.webp" alt="" loading="lazy"></span><h3>Explore what’s next</h3><p>Learn more about Raindrop and discuss the next steps together.</p></article><article class="step" aria-label="Step 4 of 4"><span class="step-number">04</span><span class="step-icon"><img src="assets/pexels-home-together.webp" alt="" loading="lazy"></span><h3>Stay connected</h3><p>Keep the conversation going as you find the right way forward.</p></article></div>
+            <div class="carousel-controls" hidden><button class="carousel-button" type="button" data-carousel="previous" aria-label="Previous step" aria-controls="steps-track">←</button><button class="carousel-button" type="button" data-carousel="next" aria-label="Next step" aria-controls="steps-track">→</button><button class="carousel-pause" type="button" data-carousel="pause" aria-pressed="false">Pause movement</button><span class="carousel-status" aria-live="polite"></span></div>
+          </div>
+        </section>
+
+        <section class="contact-section wrap reveal" id="contact"><div class="contact-inner" data-video-container data-video-label="raindrop video"><video class="contact-video" muted loop playsinline preload="none" poster="assets/pexels-raindrop-poster.jpg" aria-hidden="true"><source src="assets/pexels-raindrop-water.mp4" type="video/mp4"></video><div class="contact-overlay" aria-hidden="true"></div><div class="contact-copy"><span class="label">LET’S CONNECT</span><h2>Every good thing<br>starts with <em>hello.</em></h2><p>Questions about Raindrop Healthcare? We’d love to hear from you. Our contact details will be available here soon.</p><div class="contact-actions"><button class="button button-primary" disabled><svg><use href="#icon-phone"/></svg> Call us <span>Coming soon</span></button><button class="button button-white" disabled><svg><use href="#icon-chat"/></svg> WhatsApp <span>Coming soon</span></button></div></div><button class="video-toggle contact-video-toggle" type="button" hidden aria-label="Pause raindrop video">Ⅱ</button></div></section>
+      </main>
+
+      <footer class="footer"><div class="footer-title" aria-hidden="true">CARE BEGINS AT HOME <span>✳</span></div><div class="footer-content wrap"><div class="footer-brand"><a class="brand brand-inverse" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>raindrop<span class="brand-sub">healthcare</span></span></a><p>A little more care, every day.</p></div><div class="footer-nav"><span>EXPLORE</span><a href="#about">Our approach</a><a href="#care">Care at home</a><a href="#how">Getting started</a></div><div class="footer-nav"><span>GET IN TOUCH</span><a href="#contact">Contact Raindrop</a><p>Contact details coming soon.</p></div><a class="footer-top" href="#top">Back to top <span>↑</span></a></div><div class="footer-bottom wrap"><span>© <span id="year"></span> Raindrop Healthcare</span><span>Made with care, for life at home.</span></div></footer>
+    </div>
+  </body>
+</html>
