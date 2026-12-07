@@ -242,3 +242,11 @@
   .hero-copy{align-items:center;text-align:center}
   .hero .button-row{justify-content:center}
 }
+
+/* Match icon sizing across controls and decorative accents. */
+.menu-toggle{color:var(--green)}
+.menu-toggle svg,.carousel-button svg,.video-toggle svg,.round-arrow svg,.footer-top svg,.floating-arrow{width:18px;height:18px;display:block}
+.video-toggle,.carousel-button{display:grid;place-items:center}
+.video-toggle[hidden],.carousel-controls[hidden]{display:none}
+.footer-title svg{width:.65em;height:.65em;color:var(--lime);vertical-align:middle;stroke-width:1.2}
+.care-heading h2{margin-top:0}

@@ -39,7 +39,7 @@ document.querySelectorAll('[data-video-container]').forEach((container) => {
     container.classList.add('video-playing');
     toggle.hidden = false;
     toggle.setAttribute('aria-label', `Pause ${label}`);
-    toggle.textContent = 'Ⅱ';
+    toggle.querySelector('use').setAttribute('href', '#icon-pause');
   });
   video.addEventListener('error', () => {
     container.classList.remove('video-playing');
@@ -53,7 +53,7 @@ document.querySelectorAll('[data-video-container]').forEach((container) => {
       userPaused = true;
       video.pause();
       toggle.setAttribute('aria-label', `Play ${label}`);
-      toggle.textContent = '▶';
+      toggle.querySelector('use').setAttribute('href', '#icon-play');
     }
   });
   if ('IntersectionObserver' in window) {
@@ -114,7 +114,7 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   });
 
   const groups = [
-    ['.hero-copy .eyebrow, .hero-description, .button-row, .hero-bottom', 'motion-rise'],
+    ['.hero-copy .eyebrow, .hero-description, .button-row', 'motion-rise'],
     ['.hero-media', 'motion-media'],
     ['.intro .section-kicker, .intro-copy', 'motion-rise'],
     ['.principles > *', 'motion-card'],
