@@ -134,8 +134,8 @@
 .principle-pair .card-video{object-position:70% 32%}
 .principle-pair .principle-card{position:relative;z-index:1;min-height:310px;height:100%;border-radius:0;pointer-events:none}
 .principle-pair .principle-card>div:not(.line-art),.principle-pair .card-number{max-width:48%}
-.principle-pair .principle-light{background:linear-gradient(90deg,#e9f0e7 0%,#e9f0e7 35%,rgba(233,240,231,.96) 45%,rgba(233,240,231,.65) 58%,transparent 77%)}
-.principle-pair .principle-green{background:linear-gradient(90deg,#176c5d 0%,#176c5d 35%,rgba(23,108,93,.96) 45%,rgba(23,108,93,.65) 58%,transparent 77%)}
+.principle-pair .principle-light{background:linear-gradient(90deg,#e9f0e7 0%,#e9f0e7 20%,rgba(233,240,231,.94) 30%,rgba(233,240,231,.76) 42%,rgba(233,240,231,.3) 58%,transparent 72%)}
+.principle-pair .principle-green{background:linear-gradient(90deg,#176c5d 0%,#176c5d 20%,rgba(23,108,93,.94) 30%,rgba(23,108,93,.76) 42%,rgba(23,108,93,.3) 58%,transparent 72%)}
 .principle-pair .photo-tag{left:auto;right:12px;width:40%;z-index:1}
 .care-text-card::after{display:none}
 @media(min-width:1001px){
